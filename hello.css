@@ -1,0 +1,25 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+    background:linear-gradient(120deg, #1e3c72,#1e3c72,#2a5298);
+}
+
+    .container{
+        display:flex;justify-content:center align-items:center;height;100vh;
+    }
+    .form box{
+        width:400px; background-white padding:25px; border-radius:10px;box-shadow:0 0
+    20px rgba(0,0,0,0.3);
+}
+    h2{
+        text-align: center;color:#1e3c72
+    }
+    input box{
+        margin-top: 12px;
+    }
+    lable{font-weight:bold;}
+    input,select,textarea{width: 100px;padding 10px; margin-top:5px; border-radius:5px;border:1px solid;}
+    #ccc; box-sizing:border-box;}
+    textarea{height:70px;}
+    radio-group{}
